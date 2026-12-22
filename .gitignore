@@ -1,0 +1,4 @@
+tools/fonts/
+.env
+*.env
+__pycache__/
